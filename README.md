@@ -13,7 +13,7 @@ Languages: Python, C++, C, R
 
 Data Science: Pandas, NumPy, scikit-learn, TensorFlow
 
-Web Dev: HTML, CSS, JavaScript (basic), Node.js
+Web Dev: HTML, CSS, JavaScript, Node.js
 
 Frameworks/Libraries/Tools:  Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebooks, Google Colab, Git, GitHub
  
